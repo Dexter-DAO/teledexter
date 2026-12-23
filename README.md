@@ -16,7 +16,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111111" alt="MIT license"></a>
 </p>
 
-Teledexter is a phone line to your own Dexter, the AI agent attached to your self-custodial Dexter account. You call Dexter from your verified number, or Dexter calls you for an arranged call. On the call it reads your portfolio, researches assets, and buys or sells tokenized stocks under the standing permission you set in advance with your passkey. Calls triggered by saved watches are implemented but not yet proven in production. This repository is the voice broker that runs those calls. Teledexter succeeds an earlier product, Dexter Phone; the service and its process are still named `dexter-broker`.
+Teledexter is a phone line to your own Dexter, the AI agent attached to your self-custodial Dexter Account. You call Dexter from your verified number, or Dexter calls you for an arranged call. On the call it reads your portfolio, researches assets, and buys or sells tokenized stocks under the standing permission you set in advance with your passkey. Calls triggered by saved watches are implemented but not yet proven in production. This repository is the voice broker that runs those calls. Teledexter succeeds an earlier product, Dexter Phone; the service and its process are still named `dexter-broker`.
 
 ## Live on mainnet
 
@@ -31,7 +31,7 @@ Each of these trades was requested by voice on a phone call to Dexter and settle
 | 2026-10-13 05:56 | Bought 0.00289197 AAPLx for 1 USDC | [`3ooYTJWw…UXFWst`](https://solscan.io/tx/3ooYTJWwYR5uSKLyKZV9mV1EjKV8DggiWoHfh6VevUvKRJQwciiuftvUFhNwTMtSwZCvA6HfBog6bXyzdPUXFWst) |
 | 2026-10-13 06:26 | Bought 0.00289167 AAPLx for 1 USDC on the [demo call](https://www.loom.com/share/db201aec86bf4108a203e63542ab5e1d) | [`3669NH69…VWmcz5`](https://solscan.io/tx/3669NH69yj9MzQRSW9hCYnsV9uHA62QwQzmDBTgq3i9ynMhV9dJKve1j2y52jDpom7SFxwFpbjkFHc8S1qVWmcz5) |
 
-The limits each trade ran under are enforced on-chain by the Dexter Vault program, [`Hg3wRayd…pncj2fhc`](https://solscan.io/account/Hg3wRaydFtJhYrdvYrKECacpJYDsC9Px7yKmpncj2fhc), which is not part of this repository.
+The limits each trade ran under are enforced on-chain by the Dexter Vault program, [`Hg3wRayd…pncj2fhc`](https://solscan.io/account/Hg3wRaydFtJhYrdvYrKECacpJYDsC9Px7yKmpncj2fhc), which is not part of this repository. Vault is Dexter's earlier program. The current Dexter Account programs, which split the account from the key, run on Solana devnet; their test records are in [dexter-article-evidence](https://github.com/Dexter-DAO/dexter-article-evidence).
 
 ## How it works
 
